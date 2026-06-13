@@ -1,0 +1,565 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Danish Shaikh | Premium House Designs & Architecture</title>
+    <style>
+        /* --- CSS ANIMATIONS & KEYFRAMES --- */
+        @keyframes fadeInDown {
+            from { opacity: 0; transform: translateY(-30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(40px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        @keyframes fadeInLeft {
+            from { opacity: 0; transform: translateX(-50px); }
+            to { opacity: 1; transform: translateX(0); }
+        }
+        @keyframes glowPulse {
+            0% { box-shadow: 0 0 0 0 rgba(230, 126, 34, 0.5); }
+            70% { box-shadow: 0 0 0 15px rgba(230, 126, 34, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(230, 126, 34, 0); }
+        }
+
+        /* --- GLOBAL BASE STYLES --- */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background-color: #0b132b; /* Luxury Premium Dark Theme */
+            color: #f4f7f6;
+            line-height: 1.7;
+            overflow-x: hidden;
+        }
+
+        /* --- NAVIGATION BAR --- */
+        header {
+            background: rgba(11, 19, 43, 0.95);
+            border-bottom: 2px solid #1c2541;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            backdrop-filter: blur(10px);
+            animation: fadeInDown 1s ease;
+        }
+
+        .nav-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 26px;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            background: linear-gradient(135deg, #e67e22, #f1c40f);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .logo:hover {
+            transform: scale(1.05);
+        }
+
+        .nav-links {
+            list-style: none;
+            display: flex;
+            gap: 25px;
+        }
+
+        .nav-links a {
+            color: #f4f7f6;
+            text-decoration: none;
+            font-size: 15px;
+            font-weight: 500;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            position: relative;
+            padding: 5px 0;
+            transition: color 0.3s;
+        }
+
+        .nav-links a::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: #e67e22;
+            transition: width 0.3s ease;
+        }
+
+        .nav-links a:hover::after {
+            width: 100%;
+        }
+
+        .nav-links a:hover {
+            color: #e67e22;
+        }
+
+        /* --- HERO BANNER SECTION --- */
+        .hero {
+            position: relative;
+            min-height: 85vh;
+            background: linear-gradient(rgba(11, 19, 43, 0.82), rgba(11, 19, 43, 0.92)), 
+                        url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1920&q=80') no-repeat center center/cover;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 40px 20px;
+        }
+
+        .hero h1 {
+            font-size: 55px;
+            font-weight: 800;
+            color: #fff;
+            margin-bottom: 20px;
+            letter-spacing: 1px;
+            animation: fadeInUp 1s ease both;
+        }
+
+        .hero h1 span {
+            color: #e67e22;
+            text-shadow: 0 0 20px rgba(230, 126, 34, 0.3);
+        }
+
+        .hero p {
+            font-size: 22px;
+            color: #cbd5e1;
+            max-width: 800px;
+            margin-bottom: 35px;
+            animation: fadeInUp 1s ease both;
+            animation-delay: 0.3s;
+        }
+
+        .cta-btn {
+            display: inline-block;
+            background: linear-gradient(135deg, #e67e22, #d35400);
+            color: white;
+            padding: 16px 40px;
+            font-size: 16px;
+            font-weight: 600;
+            text-transform: uppercase;
+            text-decoration: none;
+            border-radius: 50px;
+            box-shadow: 0 10px 20px rgba(230, 126, 34, 0.3);
+            transition: all 0.3s ease;
+            animation: fadeInUp 1s ease both, glowPulse 2s infinite;
+            animation-delay: 0.6s;
+        }
+
+        .cta-btn:hover {
+            transform: translateY(-4px) scale(1.03);
+            box-shadow: 0 15px 25px rgba(230, 126, 34, 0.5);
+        }
+
+        /* --- CONTAINER WRAPPER --- */
+        .container {
+            max-width: 1200px;
+            margin: 60px auto;
+            padding: 0 20px;
+        }
+
+        /* --- STUDIO INTRO BLOCK --- */
+        .intro-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+            align-items: center;
+            background: #1c2541;
+            padding: 40px;
+            border-radius: 16px;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.2);
+            margin-bottom: 70px;
+            animation: fadeInLeft 1s ease;
+        }
+
+        .intro-text h2 {
+            font-size: 32px;
+            color: #fff;
+            margin-bottom: 15px;
+            border-left: 5px solid #e67e22;
+            padding-left: 15px;
+        }
+
+        .intro-text p {
+            color: #94a3b8;
+            font-size: 16px;
+        }
+
+        .stats-boxes {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+
+        .stat-card {
+            background: #0b132b;
+            padding: 25px;
+            border-radius: 12px;
+            text-align: center;
+            border: 1px solid #3a506b;
+            transition: 0.3s;
+        }
+
+        .stat-card:hover {
+            border-color: #e67e22;
+            transform: translateY(-5px);
+        }
+
+        .stat-card h3 {
+            font-size: 36px;
+            color: #e67e22;
+            margin-bottom: 5px;
+        }
+
+        /* --- SECTION HEADERS --- */
+        .section-title {
+            text-align: center;
+            font-size: 38px;
+            margin-bottom: 50px;
+            position: relative;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .section-title::after {
+            content: '';
+            display: block;
+            width: 80px;
+            height: 4px;
+            background: #e67e22;
+            margin: 15px auto 0;
+            border-radius: 2px;
+        }
+
+        /* --- HOUSE DESIGNS CARDS GRID --- */
+        .design-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 30px;
+        }
+
+        .design-card {
+            background: #1c2541;
+            border-radius: 16px;
+            overflow: hidden;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+            transition: all 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
+            border: 1px solid rgba(255,255,255,0.05);
+            position: relative;
+        }
+
+        .design-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 40px rgba(230, 126, 34, 0.2);
+            border-color: rgba(230, 126, 34, 0.5);
+        }
+
+        .design-img-placeholder {
+            height: 240px;
+            background-size: cover;
+            background-position: center;
+            transition: transform 0.5s;
+        }
+
+        .design-card:hover .design-img-placeholder {
+            transform: scale(1.05);
+        }
+
+        /* Architecture Background Visuals (Unsplash HD Links) */
+        .img-modern { background-image: url('https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=600&q=80'); }
+        .img-villa { background-image: url('https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=600&q=80'); }
+        .img-minimalist { background-image: url('https://images.unsplash.com/photo-1600566753376-12c8ab7fb75b?auto=format&fit=crop&w=600&q=80'); }
+        .img-haveli { background-image: url('https://images.unsplash.com/photo-1585129638132-b492b7673b6b?auto=format&fit=crop&w=600&q=80'); }
+        .img-eco { background-image: url('https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=600&q=80'); }
+        .img-townhouse { background-image: url('https://images.unsplash.com/photo-1564013799919-ab600027ffc6?auto=format&fit=crop&w=600&q=80'); }
+
+        .design-badge {
+            position: absolute;
+            top: 15px;
+            left: 15px;
+            background: #e67e22;
+            color: white;
+            padding: 6px 15px;
+            font-size: 12px;
+            font-weight: 600;
+            text-transform: uppercase;
+            border-radius: 20px;
+        }
+
+        .design-info {
+            padding: 30px;
+        }
+
+        .design-info h3 {
+            font-size: 22px;
+            color: #fff;
+            margin-bottom: 12px;
+            transition: color 0.3s;
+        }
+
+        .design-card:hover .design-info h3 {
+            color: #e67e22;
+        }
+
+        .design-info p {
+            color: #94a3b8;
+            font-size: 15px;
+            margin-bottom: 20px;
+        }
+
+        .specs-list {
+            display: flex;
+            gap: 15px;
+            border-top: 1px solid #3a506b;
+            padding-top: 15px;
+            font-size: 13px;
+            color: #cbd5e1;
+        }
+
+        /* --- CONSULTATION FORM --- */
+        .contact-section {
+            background: linear-gradient(135deg, #1c2541, #0b132b);
+            border-radius: 20px;
+            padding: 50px;
+            border: 1px solid #3a506b;
+            margin-top: 80px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+        }
+
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr 1.2fr;
+            gap: 50px;
+        }
+
+        .contact-details h2 {
+            font-size: 34px;
+            color: #fff;
+            margin-bottom: 20px;
+        }
+
+        .contact-details p { color: #94a3b8; }
+
+        .contact-form-box {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+
+        .contact-form-box .full-width { grid-column: span 2; }
+
+        .contact-form-box input, .contact-form-box select, .contact-form-box textarea {
+            width: 100%;
+            padding: 14px;
+            background: #0b132b;
+            border: 2px solid #3a506b;
+            border-radius: 8px;
+            color: white;
+            font-size: 15px;
+            outline: none;
+            transition: all 0.3s;
+        }
+
+        .contact-form-box input:focus, .contact-form-box select:focus, .contact-form-box textarea:focus {
+            border-color: #e67e22;
+            box-shadow: 0 0 10px rgba(230, 126, 34, 0.3);
+            transform: translateX(4px);
+        }
+
+        .submit-btn {
+            grid-column: span 2;
+            background: linear-gradient(135deg, #e67e22, #d35400);
+            color: white;
+            border: none;
+            padding: 16px;
+            font-size: 16px;
+            font-weight: 600;
+            text-transform: uppercase;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .submit-btn:hover {
+            transform: scale(1.02);
+            box-shadow: 0 8px 20px rgba(230, 126, 34, 0.5);
+        }
+
+        /* --- FOOTER --- */
+        footer {
+            background: #0b132b;
+            border-top: 2px solid #1c2541;
+            padding: 30px;
+            text-align: center;
+            color: #94a3b8;
+            margin-top: 80px;
+        }
+        footer span { color: #e67e22; font-weight: bold; }
+
+        /* Responsive Setup */
+        @media (max-width: 968px) {
+            .intro-grid, .contact-grid { grid-template-columns: 1fr; gap: 30px; }
+            .hero h1 { font-size: 38px; }
+        }
+        @media (max-width: 768px) {
+            .nav-container { flex-direction: column; gap: 15px; }
+            .contact-form-box { grid-template-columns: 1fr; }
+            .contact-form-box .full-width, .submit-btn { grid-column: span 1; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="nav-container">
+            <div class="logo">Danish Shaikh</div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">Studio</a></li>
+                <li><a href="#designs">Ghar Designs</a></li>
+                <li><a href="#contact">Consultation</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <div class="hero" id="home">
+        <h1>Danish Shaikh <span>House Design Studio</span></h1>
+        <p>Aapke sapno ke ghar ko premium architectural concepts aur ultra-modern layouts ke sath real life me plan karein.</p>
+        <a href="#designs" class="cta-btn">Explore Live Designs ✨</a>
+    </div>
+
+    <div class="container">
+        
+        <section id="about" class="intro-grid">
+            <div class="intro-text">
+                <h2>Visionary Architecture</h2>
+                <p>Mera maqsad har ek space ko lajawab, strong aur space-efficient banana hai. Is studio me aapko alag-alag requirements ke hisab se customized structure blueprints milte hain jo aapke neighborhood me sabse alag chamkenge.</p>
+            </div>
+            <div class="stats-boxes">
+                <div class="stat-card"><h3>50+</h3><p>House Layouts</p></div>
+                <div class="stat-card"><h3>100%</h3><p>3D Modern View</p></div>
+                <div class="stat-card"><h3>Elite</h3><p>Premium Feel</p></div>
+                <div class="stat-card"><h3>Unique</h3><p>Space Planning</p></div>
+            </div>
+        </section>
+
+        <section id="designs">
+            <h2 class="section-title">Ghar Ke Alag Alag Designs</h2>
+            
+            <div class="design-grid">
+                
+                <div class="design-card">
+                    <div class="design-img-placeholder img-modern"><span class="design-badge">New Age</span></div>
+                    <div class="design-info">
+                        <h3>1. Ultra-Modern Glass House</h3>
+                        <p>Open view layout, floor-to-ceiling glass panel windows aur geometric styling. Yeh design un logo ke liye hai jo maximum sunlight aur modern futuristic look chahte hain.</p>
+                        <div class="specs-list"><span>📐 3500 Sq.Ft</span><span>🛏️ 4 BHK</span><span>🚗 Double Garage</span></div>
+                    </div>
+                </div>
+
+                <div class="design-card">
+                    <div class="design-img-placeholder img-villa"><span class="design-badge">Luxury</span></div>
+                    <div class="design-info">
+                        <h3>2. Royal Luxury Villa</h3>
+                        <p>Bade infinity pool structure, terrace garden aur elevated grand front entrance wala design jo aapke plot ko ek shandaar palace look deta hai.</p>
+                        <div class="specs-list"><span>📐 5500 Sq.Ft</span><span>🛏️ 5 BHK</span><span>🏊 Private Pool</span></div>
+                    </div>
+                </div>
+
+                <div class="design-card">
+                    <div class="design-img-placeholder img-minimalist"><span class="design-badge">Clean Art</span></div>
+                    <div class="design-info">
+                        <h3>3. Minimalist Aesthetic House</h3>
+                        <p>Fuss-free lines, intelligent hidden storage solutions aur earthy textures. Dimaag ko sukoon dene wala aur kam budget me premium dikhne wala shandaar model.</p>
+                        <div class="specs-list"><span>📐 2200 Sq.Ft</span><span>🛏️ 3 BHK</span><span>🌿 Courtyard</span></div>
+                    </div>
+                </div>
+
+                <div class="design-card">
+                    <div class="design-img-placeholder img-haveli"><span class="design-badge">Heritage</span></div>
+                    <div class="design-info">
+                        <h3>4. Modern Indian Haveli</h3>
+                        <p>Traditional Indian style central aangan (courtyard), stone pillar arches aur elegant jharokha brackets jo hamare culture aur modern luxuries ka perfect balance hai.</p>
+                        <div class="specs-list"><span>📐 4200 Sq.Ft</span><span>🛏️ 4 BHK</span><span>🏛️ Open Aangan</span></div>
+                    </div>
+                </div>
+
+                <div class="design-card">
+                    <div class="design-img-placeholder img-eco"><span class="design-badge">Eco Friendly</span></div>
+                    <div class="design-info">
+                        <h3>5. Eco-Sustainable House</h3>
+                        <p>Natural temperature control system, integrated solar roof panel setups aur dynamic ventilation jo bijli ka bill bachaye aur ghar ko thanda rakhe.</p>
+                        <div class="specs-list"><span>📐 2800 Sq.Ft</span><span>🛏️ 3 BHK</span><span>☀️ Solar Fit</span></div>
+                    </div>
+                </div>
+
+                <div class="design-card">
+                    <div class="design-img-placeholder img-townhouse"><span class="design-badge">Smart Fit</span></div>
+                    <div class="design-info">
+                        <h3>6. Smart Compact Townhouse</h3>
+                        <p>Kam space me space optimization ka badiya udaharan. Floating stairs, hidden panels aur tech-enabled home controls se loaded layout.</p>
+                        <div class="specs-list"><span>📐 1500 Sq.Ft</span><span>🛏️ 3 BHK</span><span>🤖 Automation</span></div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <section id="contact" class="contact-section">
+            <div class="contact-grid">
+                <div class="contact-details">
+                    <h2>Chaliye Aapka Ghar Design Karte Hain</h2>
+                    <p>Upar diye gaye designs me se aapko kaun sa sabse jyada pasand aaya? Apni requirement fill karein, Danish Shaikh studio aapki help karega.</p>
+                </div>
+
+                <div>
+                    <form class="contact-form-box" onsubmit="event.preventDefault(); alert('🚀 Danish Shaikh Design Studio: Aapka message receive ho gaya! Hum jald hi aapse baat karenge.');">
+                        <input type="text" placeholder="Aapka Shubh Naam" required>
+                        <input type="email" placeholder="Aapka Email" required>
+                        
+                        <select class="full-width" required>
+                            <option value="" disabled selected>Kaun sa design select kiya?</option>
+                            <option value="modern">Ultra-Modern Glass House</option>
+                            <option value="villa">Royal Luxury Villa</option>
+                            <option value="minimalist">Minimalist Aesthetic House</option>
+                            <option value="haveli">Modern Indian Haveli</option>
+                            <option value="eco">Eco-Sustainable House</option>
+                            <option value="compact">Smart Compact Townhouse</option>
+                        </select>
+
+                        <textarea class="full-width" rows="4" placeholder="Apne plot ka size ya koi special layout requirements batayein..." required></textarea>
+                        
+                        <button type="submit" class="submit-btn">Consultation Call Book Karein 📞</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+    </div>
+
+    <footer>
+        <p>&copy; 2026 <span>Danish Shaikh House Design & Architecture</span>. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
